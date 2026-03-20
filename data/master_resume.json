@@ -1,0 +1,72 @@
+{
+  "basics": {
+    "name": "Jane Doe",
+    "email": "jane.doe@example.com",
+    "phone": "+1 555-0100",
+    "location": "San Francisco, CA",
+    "website": "github.com/janedoe"
+  },
+  "summary": "Software Engineer with 5+ years of experience in backend development, data pipelines, and cloud infrastructure. Passionate about building scalable and robust systems.",
+  "experience": [
+    {
+      "company": "TechCorp",
+      "title": "Senior Backend Engineer",
+      "start_date": "2021",
+      "end_date": "Present",
+      "bullets": [
+        "Architected a microservices backend using Python and FastAPI, reducing latency by 40%.",
+        "Migrated monolithic PostgreSQL database to distributed CockroachDB with zero downtime.",
+        "Mentored 3 junior developers and led agile sprint planning."
+      ]
+    },
+    {
+      "company": "DataSolutions Inc",
+      "title": "Data Engineer",
+      "start_date": "2018",
+      "end_date": "2021",
+      "bullets": [
+        "Built ETL pipelines using Apache Airflow and PySpark.",
+        "Optimized AWS Redshift queries, saving $5,000 monthly in compute costs.",
+        "Developed REST APIs for internal dashboards using Node.js."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of California, Berkeley",
+      "degree": "B.S. Computer Science",
+      "year": "2018"
+    }
+  ],
+  "skills": {
+    "languages": [
+      "Python",
+      "JavaScript",
+      "SQL",
+      "Go"
+    ],
+    "frameworks": [
+      "FastAPI",
+      "React",
+      "Node.js",
+      "Django"
+    ],
+    "tools": [
+      "AWS",
+      "Docker",
+      "Kubernetes",
+      "Airflow",
+      "Git"
+    ]
+  },
+  "projects": [
+    {
+      "name": "OpenSource Analytics",
+      "description": "A lightweight analytics tracker.",
+      "bullets": [
+        "Created tracking script in vanilla JS and Go backend.",
+        "Handled 10k+ concurrent events using Redis queues."
+      ]
+    }
+  ]
+}

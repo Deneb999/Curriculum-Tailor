@@ -1,0 +1,76 @@
+\documentclass[11pt, a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage{geometry}
+\geometry{a4paper, margin=0.75in}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{hyperref}
+
+% Clean section formatting
+\titleformat{\section}{\large\bfseries\uppercase}{}{0em}{}[\titlerule]
+\titlespacing{\section}{0pt}{12pt}{8pt}
+
+\begin{document}
+\pagestyle{empty}
+
+% --- HEADER ---
+\begin{center}
+{\Huge \textbf{<< basics.name >>}} \ \vspace{4pt}
+<< basics.email >> | << basics.phone >> | << basics.location >> \
+\url{<< basics.website >>}
+\end{center}
+
+% --- SUMMARY ---
+<% if summary %>
+\section*{Summary}
+<< summary >>
+<% endif %>
+
+% --- EXPERIENCE ---
+<% if experience %>
+\section*{Experience}
+<% for job in experience %>
+\noindent \textbf{<< job.title >>} \hfill << job.start_date >> -- << job.end_date >> \
+\textit{<< job.company >>} \vspace{2pt}
+\begin{itemize}[leftmargin=*, noitemsep, topsep=0pt]
+<% for bullet in job.bullets %>
+\item << bullet >>
+<% endfor %>
+\end{itemize}
+\vspace{6pt}
+<% endfor %>
+<% endif %>
+
+% --- PROJECTS ---
+<% if projects %>
+\section*{Projects}
+<% for proj in projects %>
+\noindent \textbf{<< proj.name >>}: << proj.description >>
+\begin{itemize}[leftmargin=*, noitemsep, topsep=0pt]
+<% for bullet in proj.bullets %>
+\item << bullet >>
+<% endfor %>
+\end{itemize}
+\vspace{6pt}
+<% endfor %>
+<% endif %>
+
+% --- EDUCATION ---
+<% if education %>
+\section*{Education}
+<% for edu in education %>
+\noindent \textbf{<< edu.institution >>} \hfill << edu.year >> \
+<< edu.degree >> \vspace{6pt}
+<% endfor %>
+<% endif %>
+
+% --- SKILLS ---
+<% if skills %>
+\section*{Skills}
+\noindent
+<% if skills.languages %>\textbf{Languages:} << skills.languages | join(', ') >> \ <% endif %>
+<% if skills.frameworks %>\textbf{Frameworks:} << skills.frameworks | join(', ') >> \ <% endif %>
+<% if skills.tools %>\textbf{Tools:} << skills.tools | join(', ') >> <% endif %>
+<% endif %>
+
+\end{document}
